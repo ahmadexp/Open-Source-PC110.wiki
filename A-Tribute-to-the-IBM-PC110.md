@@ -207,10 +207,19 @@ This project would not have been possible without:
 - The **open hardware & retrocomputing community** — for encouragement, contributions, and documentation support
 
 ---
+> Press
 
-## Featured on Hackaday
+### Featured on Hackaday
 
 Read the article: [https://hackaday.com/2025/04/06/reverse-engineering-the-ibm-pc110-one-pcb-at-a-time/](https://hackaday.com/2025/04/06/reverse-engineering-the-ibm-pc110-one-pcb-at-a-time/)
+
+### Featured on Taka's blog:
+- [PC110 New PSU](https://garakutaen.sakura.ne.jp/misc2/MlogmP3.html#e0318)
+- [PC110 PCB Pattern](https://garakutaen.sakura.ne.jp/misc2/MlogmP1.html#e0130)
+- [PC110 PCB Layout creation](https://garakutaen.sakura.ne.jp/misc2/MlogmP2.html#e0208)
+- [PC110 New Docking Station PCB](https://garakutaen.sakura.ne.jp/misc2/MlogmP3.html#e0324)
+- [X-ray photos of the inside of the PC110's LSI](https://garakutaen.sakura.ne.jp/misc2/MlogmP2.html#e0225)
+
 
 > “The kind of project that goes beyond repair — it preserves design history, reveals hidden hardware, and makes future restoration possible.”
 
