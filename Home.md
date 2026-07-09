@@ -1,8 +1,43 @@
-# A Tribute to the IBM PC110
+<p align="center">
+  <img width="760" alt="Open-Source PC110 logo" src="https://raw.githubusercontent.com/wiki/ahmadexp/Open-Source-PC110/images/open-source-pc110-logo.png" />
+</p>
+
+<h1 align="center">A Tribute to the IBM PC110</h1>
+
+<p align="center">
+  The story behind the open-source, signal-for-signal reverse engineering of IBM's 1995 Palm Top PC110.
+</p>
+
+<p align="center">
+  <a href="https://github.com/ahmadexp/Open-Source-PC110"><strong>Repository</strong></a>
+  ·
+  <a href="https://github.com/ahmadexp/Open-Source-PC110/tree/main/PCB"><strong>Recreated PCBs</strong></a>
+  ·
+  <a href="https://github.com/ahmadexp/Open-Source-PC110/tree/main/Discovery"><strong>Discovery notes</strong></a>
+  ·
+  <a href="https://github.com/ahmadexp/Open-Source-PC110/tree/main/Components"><strong>Components</strong></a>
+  ·
+  <a href="https://github.com/ahmadexp/Open-Source-PC110/tree/main/Mods"><strong>Mods</strong></a>
+</p>
 
 ## A Deep Dive into Silicon, Sandpaper, and Secrets of the IBM PC110
 
 **Reverse engineering the beloved IBM PC110, a 486SX-based subnotebook from the 90s, released exclusively in Japan with custom repackaged BGA chips, custom ASICs, and an attractive form factor.**
+
+---
+
+## How to use this wiki
+
+This wiki is the narrative front door for the project. It explains why the PC110 matters, how the boards were reconstructed, and what the reverse-engineering work unlocked. The repository itself contains the source artifacts: KiCad projects, schematics, ROM dumps, scans, datasheets, notes, mods, and software.
+
+| Start with... | Best link |
+|---|---|
+| Project story and motivation | This page |
+| Full source tree | [ahmadexp/Open-Source-PC110](https://github.com/ahmadexp/Open-Source-PC110) |
+| Board layouts and schematics | [PCB](https://github.com/ahmadexp/Open-Source-PC110/tree/main/PCB) |
+| Service and subsystem notes | [Discovery](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Discovery) |
+| Chip and ROM analysis | [Components](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Components) |
+| Modern hardware redesigns | [Mods](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Mods) |
 
 ---
 
@@ -174,16 +209,19 @@ ROMs for M38223 and M3881 were extracted (thanks to **Kevin Moonlight**).
 
 ## Everything is Open-Source
 
-GitHub Repo: [https://github.com/ahmadexp/Open-Source-PC110](https://github.com/ahmadexp/Open-Source-PC110)
+GitHub repo: [ahmadexp/Open-Source-PC110](https://github.com/ahmadexp/Open-Source-PC110)
 
-### Contents
+### Repository contents
 
-- `/scans/` — 10-layer PCB scans  
-- `/kicad/` — Full KiCad schematic/layout  
-- `/rom_dumps/` — ROM binaries  
-- `/die_images/` — Die photographs  
-- `/pinouts/` — Pin mappings  
-- `/notes/` — Research notes
+| Folder | What it contains |
+|---|---|
+| [`PCB`](https://github.com/ahmadexp/Open-Source-PC110/tree/main/PCB) | Recreated KiCad schematics and PCB layouts for the mainboard, PSU, keyboard membrane, dock, modem, and RAM module |
+| [`Components`](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Components) | Chip notes, firmware and ROM dumps, die-level investigation, and internal disk images |
+| [`Discovery`](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Discovery) | Subsystem deep-dives, service manual, power sequence notes, live dumps, and reverse-engineered tools |
+| [`Optical`](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Optical) | Optical scans, X-rays, layer images, and chip photos |
+| [`Datasheets`](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Datasheets) | Datasheets, connector maps, chip pinouts, and reference material |
+| [`Mods`](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Mods) | Hardware redesigns and upgrades, including ITX variants, CPU upgrade work, RAM expansion, and TFT replacement |
+| [`Software`](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Software) | PC110 configuration and system-management tools |
 
 ---
 
@@ -223,4 +261,3 @@ Read the article: [https://hackaday.com/2025/04/06/reverse-engineering-the-ibm-p
 - GitHub: [ahmadexp/Open-Source-PC110](https://github.com/ahmadexp/Open-Source-PC110)  
 - Contact: Ahmad Byagowi / [@ahmadexp](https://github.com/ahmadexp)  
 - YouTube video coming soon!
-
