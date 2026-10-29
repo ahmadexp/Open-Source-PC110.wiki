@@ -1,263 +1,79 @@
-<p align="center">
-  <img width="760" alt="Open-Source PC110 logo" src="https://raw.githubusercontent.com/wiki/ahmadexp/Open-Source-PC110/images/open-source-pc110-logo.png" />
-</p>
-
 <h1 align="center">A Tribute to the IBM PC110</h1>
 
 <p align="center">
-  The story behind the open-source, signal-for-signal reverse engineering of IBM's 1995 Palm Top PC110.
+  <strong>Understand the hardware. Preserve the evidence. Experience the machine.</strong><br />
+  The field guide to the 1995 palm-sized PC, its reconstructed electronics, and PC110 Atlas.
 </p>
 
 <p align="center">
-  <a href="https://github.com/ahmadexp/Open-Source-PC110"><strong>Repository</strong></a>
-  ·
-  <a href="https://github.com/ahmadexp/Open-Source-PC110/tree/main/PCB"><strong>Recreated PCBs</strong></a>
-  ·
-  <a href="https://github.com/ahmadexp/Open-Source-PC110/tree/main/Discovery"><strong>Discovery notes</strong></a>
-  ·
-  <a href="https://github.com/ahmadexp/Open-Source-PC110/tree/main/Components"><strong>Components</strong></a>
-  ·
-  <a href="https://github.com/ahmadexp/Open-Source-PC110/tree/main/Mods"><strong>Mods</strong></a>
+  <a href="https://apps.apple.com/us/app/pc-110/id6801404183"><img height="48" alt="Download on the App Store" src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" /></a>
+  <a href="https://play.google.com/store/apps/details?id=org.opensourcepc110.atlas"><img height="58" alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" /></a>
 </p>
 
-## A Deep Dive into Silicon, Sandpaper, and Secrets of the IBM PC110
-
-**Reverse engineering the beloved IBM PC110, a 486SX-based subnotebook from the 90s, released exclusively in Japan with custom repackaged BGA chips, custom ASICs, and an attractive form factor.**
-
----
-
-## How to use this wiki
-
-This wiki is the narrative front door for the project. It explains why the PC110 matters, how the boards were reconstructed, and what the reverse-engineering work unlocked. The repository itself contains the source artifacts: KiCad projects, schematics, ROM dumps, scans, datasheets, notes, mods, and software.
-
-| Start with... | Best link |
-|---|---|
-| Project story and motivation | This page |
-| Full source tree | [ahmadexp/Open-Source-PC110](https://github.com/ahmadexp/Open-Source-PC110) |
-| Board layouts and schematics | [PCB](https://github.com/ahmadexp/Open-Source-PC110/tree/main/PCB) |
-| Service and subsystem notes | [Discovery](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Discovery) |
-| Chip and ROM analysis | [Components](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Components) |
-| Modern hardware redesigns | [Mods](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Mods) |
+<p align="center">
+  <a href="https://github.com/ahmadexp/Open-Source-PC110/wiki/Getting-started"><strong>Start here</strong></a> ·
+  <a href="https://github.com/ahmadexp/Open-Source-PC110/wiki/Platform-compatibility"><strong>Downloads & compatibility</strong></a> ·
+  <a href="https://github.com/ahmadexp/Open-Source-PC110/wiki/Boards-and-schematics"><strong>Explore the boards</strong></a> ·
+  <a href="https://github.com/ahmadexp/Open-Source-PC110/wiki/Project-story"><strong>The project story</strong></a>
+</p>
 
 ---
 
-## Introduction: A Palm-Sized Powerhouse
+## A small computer with a remarkable amount inside
 
-The **IBM PC110**, released exclusively in **Japan in 1995**, was one of the smallest fully functional x86 systems ever made by IBM. This palmtop computer crammed a 486SX CPU, a CHIPS 65535 VGA chip, two PCMCIA slots, a CF card, and more great features into something that fits on top of your palm.
+The IBM Palm Top PC110 combines a 486SX processor, a VGA display, a Japanese keyboard, a handwriting pad, removable storage, and custom silicon in a compact clamshell. Open-Source PC110 documents how that machine works, from physical copper traces and firmware to the behavior of a running system.
 
-Despite rumors of an **English-language or U.S. release**, no such version ever reached the market. The project was reportedly in development but was quietly shelved, making the IBM PC110 unique and **regionally rare and historically mysterious**.
+**PC110 Atlas** makes that research approachable through board exploration, schematics, historical material, and, on supported editions, an interactive PC110 that runs your own compatible system media. You can explore the hardware without importing anything.
 
-What fascinated me wasn’t just the size—it was the story under the keyboard: repackaged BGA packages and chips with no public documentation, the usage of camcorder batteries instead of a proprietary battery, and a CF card slot which made the machine sort of future proof and relevant to be "practical", even today. 
+<p align="center">
+  <img width="300" alt="IBM Palm Top PC110 held in one hand" src="https://github.com/user-attachments/assets/035395bb-da18-442e-9486-4e40237b8320" />
+  <img width="240" alt="Close-up of a recreated PCB marked Made in KiCad, Monolith 2025" src="https://github.com/user-attachments/assets/a9495e3b-ffd1-410e-bfda-8d170861e6be" />
+</p>
 
-Unfortunately, most of the IBM PC110s ended up breaking down over time due to the leak of the bridge battery, causing corrosion and destroying the circuit board. It was heartbreaking to see those laptops end up in the landfill helplessly.  
+## Choose your path
 
-So I decided to **reverse engineer the entire machine**. That journey involved **sandpaper**, **ROM dumps**, **laser decapping**, **high-resolution die photos**, and the help of some brilliant hardware and software hackers. What I found includes rare chipsets, custom logic arrays, and design decisions that were both *visionary* and *tragically destructive*.
+| I want to… | Start with |
+| --- | --- |
+| Install Atlas and explore a PC110 | [Getting started](Getting-started), then [platform compatibility](Platform-compatibility) |
+| Boot PersonaWare or another compatible system | [Media packages and customization](Media-and-customization) |
+| Use touch, a mouse, the keyboard, or a folding display | [Controls and foldable displays](Controls-and-foldable-displays) |
+| Place a working 3D laptop in my surroundings | [Spatial PC110](Spatial-PC110) |
+| See the running machine on a watch | [Watch companions](Watch-companions) |
+| Trace a circuit or inspect a layer stack | [Boards and schematics](Boards-and-schematics) |
+| Understand graphics, audio, firmware, and custom chips | [System architecture](Chips-firmware-and-system-architecture) |
+| Repair an original machine or investigate an upgrade | [Repair and modernization](Repair-and-modernization) |
+| Work with DOS tools, serial diagnostics, or FPGA hardware | [Software and FPGA](Software-and-FPGA) |
+| Solve a boot, display, input, or installation problem | [Troubleshooting](Troubleshooting) |
+| Contribute a finding, correction, or test result | [Contributing and licenses](Contributing-and-licenses) |
 
----
+## What is current
 
-## A Design Ahead of Its Time and One Fatal Flaw
+**Documentation refreshed October 30, 2026.** Release channels move independently.
 
-The PC110 had forward-thinking design features, including:
+- **Apple:** the public App Store listing shows **1.0.3**, following the iPhone Duo adaptation in 1.0.2. Apple TV is available as a hardware-reference edition.
+- **Android and Wear OS:** **1.1.5** reached production on October 20. ZIP media import, fold-aware controls, and direct screen pointing are covered in the guides.
+- **Mac and Windows desktop:** **1.0.3** is published. Homebrew supports Intel and Apple silicon; Chocolatey lists 1.0.3 with **Exempted** status.
+- **Raspberry Pi:** the ARM64 review build is available, but the Pi-Apps pull request remains open.
+- **Meta Quest:** a native spatial edition exists, but it is **not publicly released on the Meta Horizon Store**. The latest confirmed review requires changes.
+- **Hardware research:** the archive includes updated board projects, service-manual corrections, live chip probes, and experimental memory/display/storage firmware work.
 
-- A **standard camcorder battery** (still sold on Amazon today)
-- A **CompactFlash card slot**, used as its primary storage drive
+See the [full compatibility matrix](Platform-compatibility) and [dated release record](Release-notes) for requirements, evidence, and validation limits.
 
-These were remarkable decisions in 1995, long before CF replaced spinning disks in industrial systems.
+## The research behind the experience
 
-But the system had a fatal flaw:  
-A small **NiMH-based bridge battery**, placed internally, which was designed to maintain power between main battery swaps.
-This was mainly because the internal PSU was unable to charge the battery while the machine was operating (things we take for granted with today's laptops). Therefore, the bridge battery was placed there to keep the machine running for about 2 minutes while you perform a battery swap.
+| Evidence | Where to explore it |
+| --- | --- |
+| Six recreated board projects, including the keyboard membrane | [KiCad projects](https://github.com/ahmadexp/Open-Source-PC110/tree/main/PCB) |
+| Mainboard, PSU, modem, dock, and RAM schematics | [Combined schematic PDF](https://github.com/ahmadexp/Open-Source-PC110/blob/main/PCB/PC110-Schematics-Combined.pdf) |
+| Optical scans, copper layers, X-rays, and die images | [Imaging archive](https://github.com/ahmadexp/Open-Source-PC110/tree/main/optical) |
+| Chip analysis, ROM studies, and reconstructed interfaces | [Components](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Components) and [Discovery](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Discovery) |
+| Bench-oriented reference and power-on diagnosis | [Unofficial service manual](https://github.com/ahmadexp/Open-Source-PC110/blob/main/Discovery/Service-Manual/readme.md) |
+| The sanding, scanning, tracing, and decapping journey | [Read the project story](Project-story) |
 
-Over time, that battery becomes a **ticking time bomb**.  
-As it fails, it **leaks potassium hydroxide (KOH)**, a highly corrosive chemical that **destroys PCB traces**, **eats through components**, and **wrecks solder joints**.  
-It’s the leading cause of death for otherwise restorable PC110 units today.
+Research notes distinguish observations from inference. A reconstructed design, a successful emulator boot, and a working physical replacement are different milestones.
 
----
+## Join the project
 
-## Sanding a 10-Layer PCB — With a Flatbed Scanner
+Share evidence, compare machines, and help preserve what remains undocumented through [GitHub Discussions](https://github.com/ahmadexp/Open-Source-PC110/discussions), [Discord](https://discord.gg/WvRh6C6WT), or the [IBM PC110 community](https://www.facebook.com/groups/985746629171739).
 
-To begin understanding the system, I took the hard and destructive, yet necessary route:  
-I **sanded the motherboard** down layer by layer.
-
-The board is just **1.0mm thick**, with **10 copper layers**, each ~**70 microns**. I used **ultra-fine grit sandpaper** to remove layers delicately, scanning the exposed surface after each pass with a **high-resolution flatbed scanner**.
-
-It was slow, imperfect, and occasionally damaging—but it worked. By the end, I had a full stack of perfectly aligned copper layers. Because I made several mistakes during the sanding and went too far, especially as I progressed through the layers, I had to sacrifice a second PCB, this time by sanding it from the other side.
-
----
-
-## Reconstructing the Board in KiCad
-
-With the scanned layers imported into **KiCad**, I aligned them and manually traced:
-
-- Every net  
-- Every via (through and blind)  
-- Every component pad  
-- Every trace/track  
-- Every power polygon  
-- Many more details  
-
-Bit by bit, the **entire circuit** came together. I gave up many times in the middle due to some complexity or unresolved issues, but each time, I returned and continued. Some traces were incomplete or degraded, but logic and redundancy allowed me to **reconstruct the full schematic** of the system. Some tracks even appeared to go nowhere—perhaps used for debugging or cut later by the manufacturer. Who knows what software IBM used in the mid-90s; certainly not KiCad.
-
----
-
-## Schematic Extraction and Deep System Insight
-
-After the layout was reconstructed and the parts were identified, I began to **extract the schematic**, piece by piece.  
-I organized different **subsystems** into separate schematic sheets, including:
-
-- Clock Tree  
-- CPU and debug port  
-- Chipset and RTC  
-- VGA controller  
-- RAM interface  
-- ROM and BIOS  
-- ASICs  
-- Super IO (FDD, Serial, LPT)  
-- Power and charging logic  
-- PCMCIA controller  
-- Audio and FM Synthesizer  
-- Storage and CF slot  
-- Keyboard/PS2  
-- IRDA and Docking station connector  
-
-This gave me exceptional insight into **how IBM and RIOS Systems engineered this device**. After extracting the full schematic, I linked it back to the layout to identify and resolve discrepancies.  
-
-The result is a schematic that **perfectly reflects the physical PCB** — signal-for-signal.
-
----
-
-## Why This Schematic Unlocks the Future
-
-With a fully accurate schematic and layout, this project now enables:
-
-- **Redesigning the motherboard** with modern components  
-- **Changing the form factor** entirely (e.g., vertical/landscape designs)  
-- **Creating a Raspberry Pi-based recreation**  
-- **Hardware diagnostics and repair**  
-- **Upgrades and mods**, including custom RAM cards, new docks, and embedded devices
-
----
-
-## The Known and Unknown Silicon
-
-Identified components:
-
-- **Intel 80486SX** CPU  
-- **CHIPS65535** VGA controller  
-- **Ricoh RB5C396** PCMCIA bridge  
-- **FDC37C665IR** for FDD, Serial, LPT  
-- **SC414281PU4** Storage Controller  
-- Various logic ICs
-
-Mysterious components:
-
-- **VL82C420** – part of the SCAMP IV chipset, no datasheet available  
-- **ES488** – no datasheet found; reverse-engineered from ISA sound card  
-- **IBM “Pluto” and “Bowman” ASICs**
-
-The VL82C420 integrates 6 known chips (VL82C59s, VL82C37s, VL82C54, VL82C018) and a custom gate array.
-
----
-
-## Decapping Chips with CLC and John McMaster
-
-With Fred Nielsen from **CLC**, we decapped the VL82C420, Pluto, and Bowman using a laser-driven photo-chemical process.  
-**John McMaster** provided high-resolution die imaging.
-
-### Inside the VL82C420
-
-- 2× VL82C59 (Interrupt Controller)  
-- 2× VL82C37 (DMA Controller)  
-- 1× VL82C54 (Timer)  
-- 1× VL82C018 (RTC)  
-- Integrated gate array  
-- BGA packaging custom-made by RIOS
-
-### Pluto and Bowman
-
-IBM-designed gate arrays responsible for:
-
-- Power sequencing  
-- Interrupt control  
-- ISA and docking logic  
-- System glue logic
-
----
-
-## PSU, Modem, and Docking Station Reverse Engineering
-
-Reverse-engineering the PSU, modem, and docking station enabled:
-
-- Full **pinout mapping**  
-- Verification of unknown connector functions  
-- Potential for **custom modern docks**
-
----
-
-## Embedded Microcontrollers and ROM Extraction
-
-| Chip           | Function                  |
-|----------------|---------------------------|
-| **M38223**     | Power sequencing          |
-| **M3881**      | Keyboard & PS/2           |
-| **D17137AGT**  | TrackPoint controller     |
-
-ROMs for M38223 and M3881 were extracted (thanks to **Kevin Moonlight**).  
-**D17137AGT** was imaged optically but not visually decoded.
-
----
-
-## Everything is Open-Source
-
-GitHub repo: [ahmadexp/Open-Source-PC110](https://github.com/ahmadexp/Open-Source-PC110)
-
-### Repository contents
-
-| Folder | What it contains |
-|---|---|
-| [`PCB`](https://github.com/ahmadexp/Open-Source-PC110/tree/main/PCB) | Recreated KiCad schematics and PCB layouts for the mainboard, PSU, keyboard membrane, dock, modem, and RAM module |
-| [`Components`](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Components) | Chip notes, firmware and ROM dumps, die-level investigation, and internal disk images |
-| [`Discovery`](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Discovery) | Subsystem deep-dives, service manual, power sequence notes, live dumps, and reverse-engineered tools |
-| [`Optical`](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Optical) | Optical scans, X-rays, layer images, and chip photos |
-| [`Datasheets`](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Datasheets) | Datasheets, connector maps, chip pinouts, and reference material |
-| [`Mods`](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Mods) | Hardware redesigns and upgrades, including ITX variants, CPU upgrade work, RAM expansion, and TFT replacement |
-| [`Software`](https://github.com/ahmadexp/Open-Source-PC110/tree/main/Software) | PC110 configuration and system-management tools |
-
----
-
-## What You Can Do
-
-- Rebuild or modify the hardware  
-- Use for emulation or form factor experiments  
-- Study VL82C420 and ES488  
-- Build docks, RAM, and CF replacements  
-- Contribute firmware or ROM analysis
-
----
-
-## Thanks and Acknowledgements
-
-This project would not have been possible without:
-
-- **Kevin Moonlight** — for microcontroller ROM extraction  
-- **Mike Lycett** — for organizing the fundraiser, coordinating the effort, and promoting the project  
-- **Nick Rogers** — for debugging and verification  
-- **John McMaster** — for high-resolution die imaging and technical consultation  
-- **CLC** — for decapping services and silicon prep  
-- The **open hardware & retrocomputing community** — for encouragement, contributions, and documentation support
-
----
-
-## Featured on Hackaday
-
-Read the article: [https://hackaday.com/2025/04/06/reverse-engineering-the-ibm-pc110-one-pcb-at-a-time/](https://hackaday.com/2025/04/06/reverse-engineering-the-ibm-pc110-one-pcb-at-a-time/)
-
-> “The kind of project that goes beyond repair — it preserves design history, reveals hidden hardware, and makes future restoration possible.”
-
----
-
-## Stay Updated
-
-- GitHub: [ahmadexp/Open-Source-PC110](https://github.com/ahmadexp/Open-Source-PC110)  
-- Contact: Ahmad Byagowi / [@ahmadexp](https://github.com/ahmadexp)  
-- YouTube video coming soon!
+The project is independent of IBM. Hardware material, application code, third-party components, and the spatial model have different licenses. Start with [credits and licensing](Contributing-and-licenses#licenses-and-ownership) before reusing or redistributing material.
