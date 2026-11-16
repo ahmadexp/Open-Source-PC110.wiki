@@ -9,7 +9,7 @@
   <a href="https://apps.apple.com/us/app/pc-110/id6801404183"><img width="144" height="48" align="middle" alt="Download on the App Store" src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" /></a>&nbsp;&nbsp;
   <a href="https://play.google.com/store/apps/details?id=org.opensourcepc110.atlas"><img width="162" align="middle" alt="Get it on Google Play" src="https://raw.githubusercontent.com/ahmadexp/Open-Source-PC110/main/Docs/branding/google-play-badge.svg" /></a>&nbsp;&nbsp;
   <a href="https://apps.microsoft.com/detail/9P4QHSVPL2VF"><img width="133" align="middle" alt="Get PC110 Atlas from the Microsoft Store" src="https://raw.githubusercontent.com/ahmadexp/Open-Source-PC110/main/Docs/branding/microsoft-store-badge.png" /></a>&nbsp;&nbsp;
-  <a href="https://www.meta.com/experiences/pc110-atlas/1424274187425765/"><img width="206" align="middle" alt="Download PC110 Atlas on the Meta Horizon Store" src="https://raw.githubusercontent.com/ahmadexp/Open-Source-PC110/main/Docs/branding/meta-horizon-store-link.svg" /></a>
+  <a href="https://www.meta.com/experiences/pc110-atlas/1424274187425765/"><img width="162" align="middle" alt="Get PC110 Atlas on the Meta Horizon Store" src="https://raw.githubusercontent.com/ahmadexp/Open-Source-PC110/main/Docs/branding/meta-horizon-store-link.svg" /></a>
 </p>
 
 <p align="center">
