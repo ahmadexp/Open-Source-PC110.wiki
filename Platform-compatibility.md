@@ -1,6 +1,6 @@
 # PC110 Atlas platform compatibility
 
-**Updated October 30, 2026.** Availability, feature support, and physical-device validation are separate. Store eligibility also depends on the device, operating system, and region.
+**Microsoft Store checked November 15, 2026; other channels checked October 30.** Availability, feature support, and physical-device validation are separate. Store eligibility also depends on the device, operating system, and region.
 
 [Released editions](#released-editions) · [Previews](#previews-and-pending-channels) · [Feature differences](#edition-differences) · [Installation](#install-or-update)
 
@@ -15,6 +15,7 @@
 | **Apple TV** | tvOS 17+ | [App Store](https://apps.apple.com/us/app/pc-110/id6801404183). Hardware, schematics, and history reference with Siri Remote navigation. No guest execution or media import. |
 | **Mac App Store** | macOS 14+, Apple M1 or later | [App Store](https://apps.apple.com/us/app/pc-110/id6801404183). Separate from the standalone desktop distribution. |
 | **Mac standalone / Homebrew** | macOS 12+; Intel x64 or Apple silicon ARM64 | **1.0.3**, published October 17. [Downloads](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/desktop-v1.0.3). Both architectures are Developer ID signed, notarized, and stapled. |
+| **Windows / Microsoft Store** | Windows 10 build 19041 or later, x64 | [PC110 Atlas](https://apps.microsoft.com/detail/9P4QHSVPL2VF), free. |
 | **Windows standalone** | Windows 10+ x64 | **1.0.3** [MSI and EXE](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/desktop-v1.0.3). Built and tested on Windows 11 x64. Installers are not Authenticode signed. |
 | **Windows / Chocolatey** | Windows 10+ x64 | [**1.0.3**](https://community.chocolatey.org/packages/pc110-atlas/1.0.3) is listed as latest with **Exempted** status. Validation and installation verification passed; scanning has a file-size exemption. |
 | **Android phones, tablets, and foldables** | Android 8.0+; ARM64 or x86-64 operating-system runtime | [Google Play](https://play.google.com/store/apps/details?id=org.opensourcepc110.atlas), **1.1.5**, production rollout published October 20. ZIP import, direct screen pointing, keyboard/mouse input, and fold-aware layouts. |
@@ -35,7 +36,6 @@ The unified Apple listing establishes the listed platform requirements and curre
 | **Android XR** | Optional Full Space laptop in the Android edition. Simulator-tested preview; physical headset input and performance remain to be validated. Separate from Meta Quest. | [Android source release](https://github.com/ahmadexp/PC110_MiSTer/releases/tag/pc110-android-1.1.5), [spatial guide](Spatial-PC110) |
 | **Amazon Fire tablets** | Separate build without Google Play services prepared. Physical-device validation and Amazon Appstore publication are not confirmed. Requires API 26+ and a 64-bit ARM64 runtime. | [Android source release](https://github.com/ahmadexp/PC110_MiSTer/releases/tag/pc110-android-1.1.5) |
 | **Raspberry Pi / Pi-Apps** | ARM64 **1.0.1 review build** available; tested on Raspberry Pi 5. Pi-Apps inclusion is **still pending**. | [Review release](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/desktop-v1.0.1), [open PR #3051](https://github.com/Botspot/pi-apps/pull/3051), [testing guide](https://github.com/ahmadexp/homebrew-pc110-atlas/blob/main/desktop/packaging/pi-apps/README.md) |
-| **Microsoft Store** | A submission exists, but public availability has not been confirmed. Use the published standalone Windows download or Chocolatey channel. | [Windows downloads](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/desktop-v1.0.3) |
 | **IRIX / Unix X11** | Experimental IRIX 6.5 MIPS n32 source kit. Linux X11 frontend checks do not establish operation on an SGI workstation. | [Source release](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/irix-v1.0.0), [build guide](https://github.com/ahmadexp/homebrew-pc110-atlas/blob/main/unix/README.md) |
 | **Browser and Tizen** | Experimental portable-core work. No claim of parity with native guest execution, audio, or spatial editions. | Follow [project discussions](https://github.com/ahmadexp/Open-Source-PC110/discussions) for distribution updates. |
 | **PlayStation** | No released edition or public installation is confirmed. | No download is advertised. |
@@ -86,6 +86,10 @@ brew upgrade --cask pc110-atlas
 ```
 
 Shut down the guest first. Back up personal media. Ordinary desktop updates preserve media; Homebrew's `--zap` removes application data.
+
+### Windows with Microsoft Store
+
+Open [PC110 Atlas in the Microsoft Store](https://apps.microsoft.com/detail/9P4QHSVPL2VF) on a compatible Windows PC and select **Get**. The listing names **Ahmad Byagowi** as the publisher.
 
 ### Windows with Chocolatey
 

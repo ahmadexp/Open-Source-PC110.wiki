@@ -6,12 +6,12 @@
 
 ## 1. Choose an edition
 
-Use [platform compatibility](Platform-compatibility) to pick the correct download. The Apple App Store, Google Play, desktop packages, and headset previews have separate release schedules and capabilities.
+Use [platform compatibility](Platform-compatibility) to pick the correct download. The Apple App Store, Google Play, Microsoft Store, desktop packages, and headset previews have separate release schedules and capabilities.
 
 - **iPhone or iPad:** install PC 110 from the App Store.
 - **Android phone, tablet, or foldable:** install PC110 from Google Play on a compatible 64-bit device.
 - **Mac:** choose the App Store edition for supported Apple silicon Macs, or the standalone/Homebrew edition for Intel and Apple silicon.
-- **Windows:** use the x64 installer or Chocolatey package.
+- **Windows:** install [PC110 Atlas from the Microsoft Store](https://apps.microsoft.com/detail/9P4QHSVPL2VF) on an x64 PC running Windows 10 build 19041 or later. The standalone installer and Chocolatey package are also available.
 - **Apple Vision Pro:** use the native visionOS edition for a spatial laptop.
 - **Apple TV:** use the reference edition to explore hardware, history, and schematics with the remote.
 - **Watch:** install the companion alongside the appropriate phone app. The phone runs the guest.

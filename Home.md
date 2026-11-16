@@ -8,6 +8,7 @@
 <p align="center">
   <a href="https://apps.apple.com/us/app/pc-110/id6801404183"><img height="48" align="middle" alt="Download on the App Store" src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" /></a>
   <a href="https://play.google.com/store/apps/details?id=org.opensourcepc110.atlas"><img height="71" align="middle" alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" /></a>
+  <a href="https://apps.microsoft.com/detail/9P4QHSVPL2VF"><img height="48" align="middle" alt="Get PC110 Atlas from the Microsoft Store" src="https://get.microsoft.com/images/en-us%20dark.svg" /></a>
 </p>
 
 <p align="center">
@@ -48,11 +49,12 @@ The IBM Palm Top PC110 combines a 486SX processor, a VGA display, a Japanese key
 
 ## What is current
 
-**Documentation refreshed October 30, 2026.** Release channels move independently.
+**Microsoft Store availability verified November 15, 2026.** Other channel notes below are from October 30.
 
 - **Apple:** the public App Store listing shows **1.0.3**, following the iPhone Duo adaptation in 1.0.2. Apple TV is available as a hardware-reference edition.
 - **Android and Wear OS:** **1.1.5** reached production on October 20. ZIP media import, fold-aware controls, and direct screen pointing are covered in the guides.
-- **Mac and Windows desktop:** **1.0.3** is published. Homebrew supports Intel and Apple silicon; Chocolatey lists 1.0.3 with **Exempted** status.
+- **Windows:** [Get PC110 Atlas from the Microsoft Store](https://apps.microsoft.com/detail/9P4QHSVPL2VF) for free on x64 PCs running Windows 10 build 19041 or later.
+- **Standalone Mac and Windows downloads:** **1.0.3** is published. Homebrew supports Intel and Apple silicon; Chocolatey lists 1.0.3 with **Exempted** status.
 - **Raspberry Pi:** the ARM64 review build is available, but the Pi-Apps pull request remains open.
 - **Meta Quest:** a native spatial edition exists, but it is **not publicly released on the Meta Horizon Store**. The latest confirmed review requires changes.
 - **Hardware research:** the archive includes updated board projects, service-manual corrections, live chip probes, and experimental memory/display/storage firmware work.

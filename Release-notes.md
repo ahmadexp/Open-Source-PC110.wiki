@@ -1,6 +1,6 @@
 # Release record and current work
 
-**Documentation review: October 30, 2026.** This page separates public availability from development and review activity. Older source READMEs can retain historical submission states; the evidence below explains the current wiki table.
+**Microsoft Store verified November 15, 2026.** The previous channel review was October 30. This page separates public availability from development and review activity. Older source READMEs can retain historical submission states; the evidence below explains the current wiki table.
 
 ## Current release snapshot
 
@@ -10,6 +10,7 @@
 | Google Play, phone/tablet | **1.1.5 (11)**, production rollout published October 20 | Maintainer Play Console confirmation October 30; [public app](https://play.google.com/store/apps/details?id=org.opensourcepc110.atlas), [corresponding source](https://github.com/ahmadexp/PC110_MiSTer/releases/tag/pc110-android-1.1.5) |
 | Google Play, Wear OS | **1.1.5 (1000011)**, production rollout published October 20 | Same maintainer confirmation and [source release](https://github.com/ahmadexp/PC110_MiSTer/releases/tag/pc110-android-1.1.5) |
 | Mac standalone / Homebrew | **1.0.3**, published October 17 | [Release](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/desktop-v1.0.3), checked October 30 |
+| Microsoft Store | Public and free for Windows x64 | [Store listing](https://apps.microsoft.com/detail/9P4QHSVPL2VF), verified November 15, 2026 in the U.S. catalog. Requires Windows 10 build 19041 or later. |
 | Windows standalone | **1.0.3**, published October 17 | [Release](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/desktop-v1.0.3), checked October 30 |
 | Chocolatey | **1.0.3**, latest, **Exempted** | [Version history and checks](https://community.chocolatey.org/packages/pc110-atlas/1.0.3#versionhistory), checked October 30 |
 | Snap | **1.0.0 stable** | [Store listing](https://snapcraft.io/pc110-atlas), checked October 30 |
@@ -72,7 +73,6 @@ The Quest candidate includes a detailed laptop, a darker casing, controller Drag
 | Android XR | Physical headset input, placement, and sustained performance validation |
 | Wear OS | Broader paired-device transport, speaker, and recovery checks |
 | Fire tablets | Hardware/file-picker validation and Amazon publication |
-| Microsoft Store | Confirmed public listing |
 | iPhone Duo and other foldables | Broader physical-device guest, accessibility, and lifecycle checks |
 | IRIX | Real SGI hardware testing |
 | Experimental BIOS patches | The hardware/runtime checks required by each patch's own README |
