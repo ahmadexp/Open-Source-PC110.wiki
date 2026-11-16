@@ -22,7 +22,7 @@ The host knows where a touch occurred, but an old guest can still interpret inpu
 
 That preparation is deliberately limited. FAT32, unsupported containers, unfamiliar directory layouts, and other operating systems are not automatically rewritten. Relative TrackPoint input remains available. Guest applications may hide or constrain their cursor, so matching the host's visible pointer is not meaningful in every program or BIOS screen.
 
-Watch transport and spatial controller rays have their own presentation/input paths. Quest build 10 adds direct LCD ray pointing, but it is not a publicly released store build.
+On Meta Quest, aim a controller at the laptop and press the trigger to select a component lesson. Selecting the LCD advances the tour. See [Quest controls](Spatial-PC110#meta-quest).
 
 ## Keyboard and pointer controls
 

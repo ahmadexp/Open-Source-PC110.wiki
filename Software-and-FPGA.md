@@ -61,7 +61,7 @@ For reproducibility, match the **version, architecture, source asset, runtime, a
 
 - [Mac/Windows desktop 1.0.3](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/desktop-v1.0.3): installers, checksums, source bundles, and validation records.
 - [Android / Wear 1.1.5](https://github.com/ahmadexp/PC110_MiSTer/releases/tag/pc110-android-1.1.5): corresponding source for the phone and watch releases.
-- [Quest 1.1.1 build 10](https://github.com/ahmadexp/PC110_MiSTer/releases/tag/pc110-quest-1.1.1-10): uploaded-candidate source, not a public store release.
+- [Meta Quest hardware exhibit](https://www.meta.com/experiences/pc110-atlas/1424274187425765/): the released education edition. The [build 10 source archive](https://github.com/ahmadexp/PC110_MiSTer/releases/tag/pc110-quest-1.1.1-10) documents an earlier preview with guest execution.
 - [Pi review build 1.0.1](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/desktop-v1.0.1): ARM64 candidate and associated test record.
 - [Unix / IRIX source kit](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/irix-v1.0.0): experimental C/X11 edition.
 

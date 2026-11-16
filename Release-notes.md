@@ -1,6 +1,6 @@
 # Release record and current work
 
-**Microsoft Store verified November 15, 2026.** The previous channel review was October 30. This page separates public availability from development and review activity. Older source READMEs can retain historical submission states; the evidence below explains the current wiki table.
+**Microsoft Store and Meta Horizon Store verified November 15, 2026.** The previous channel review was October 30. This page separates public availability from development and review activity. Older source READMEs can retain historical submission states; the evidence below explains the current wiki table.
 
 ## Current release snapshot
 
@@ -15,7 +15,7 @@
 | Chocolatey | **1.0.3**, latest, **Exempted** | [Version history and checks](https://community.chocolatey.org/packages/pc110-atlas/1.0.3#versionhistory), checked October 30 |
 | Snap | **1.0.0 stable** | [Store listing](https://snapcraft.io/pc110-atlas), checked October 30 |
 | Pi-Apps | **1.0.1 candidate**; upstream inclusion pending | [PR #3051](https://github.com/Botspot/pi-apps/pull/3051) remains open and unmerged, checked October 30 |
-| Meta Quest | **Changes requested** on 1.1.0 build 9; not released | Maintainer dashboard confirmation October 27; reconsideration request submitted that day. No approval is confirmed. [Build 10 source record](https://github.com/ahmadexp/PC110_MiSTer/releases/tag/pc110-quest-1.1.1-10) does not establish store availability. |
+| Meta Quest | **Free Early Access release** of the hardware exhibit | [Public store listing](https://www.meta.com/experiences/pc110-atlas/1424274187425765/), checked November 15, 2026. Meta lists it under Learning for Quest 2, Pro, 3, and 3S. |
 
 A timestamp above describes the evidence, not a guarantee that a channel cannot change afterward.
 
@@ -49,7 +49,7 @@ The iPhone Duo adaptation arrived in Apple 1.0.2, with hinge lock/free zoom and 
 
 Native visionOS supports an articulated laptop, independent menu placement, Drag/Rotate controls, live LCD input, and a separate flat display-sharing route. Apple Watch carries the paired iPhone's display, controls, and guest audio.
 
-The Quest candidate includes a detailed laptop, a darker casing, controller Drag/Rotate, optional local logo customization, and See-through. Build 10 adds LCD ray pointing but remains an uploaded update rather than a released replacement. Wear OS 1.1.5 is public, with physical pairing/audio coverage still limited.
+The Quest education edition, 1.2.0 (build 11), replaces the earlier guest display with component lessons. The detailed laptop opens into a hardware reference with PCB layers, reconstructed schematics, and project history. Wear OS 1.1.5 is public, with physical pairing/audio coverage still limited.
 
 [Spatial guide](Spatial-PC110) · [Watch guide](Watch-companions)
 
@@ -69,7 +69,7 @@ The Quest candidate includes a detailed laptop, a darker casing, controller Drag
 | --- | --- |
 | Windows 95 | Resolve and reproduce remaining stability/text issues across supported guest configurations |
 | Pi-Apps | Upstream maintainer acceptance |
-| Quest | Store review outcome, sustained performance improvement/validation, broader headset coverage, and build 10 physical input checks |
+| Quest | Broader physical headset checks for controller input, room view, and sustained performance |
 | Android XR | Physical headset input, placement, and sustained performance validation |
 | Wear OS | Broader paired-device transport, speaker, and recovery checks |
 | Fire tablets | Hardware/file-picker validation and Amazon publication |

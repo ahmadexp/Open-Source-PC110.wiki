@@ -111,7 +111,7 @@ On supported editions, verify that the guest is producing sound, the guest audio
 | Vision Pro window says it cannot be shared | Open **PC110 Display** in shared space; use **Prepare display for sharing** if free placement is active. |
 | The spatial menu moves with the laptop | Use the edition's corrected Drag/Rotate control and verify the build. The current free-placement menu is intended to remain fixed. |
 | Quest shows the simple model | A source build may lack the separately licensed detailed asset, or a different preview/regular app may be running. |
-| Quest See-through is black | Compare Home passthrough, toggle once, record the build, and save the guest before a headset restart. Restart resolved a documented case, but its root cause was not proven. |
+| Quest See-through is black | Check whether Quest Home shows your room, then toggle **See-through** in Atlas. If Home works and Atlas still shows black, restart the headset and reopen the exhibit. |
 | Watch has no frame or audio | Follow the connection and audio checklist in [Watch companions](Watch-companions). |
 | PCB layers look flipped or shifted | Include the board, enabled layers, viewing side, opacity, spacing, and version. See [Boards and schematics](Boards-and-schematics). |
 
