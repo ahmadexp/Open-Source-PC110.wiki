@@ -50,10 +50,10 @@ The IBM Palm Top PC110 combines a 486SX processor, a VGA display, a Japanese key
 
 ## What is current
 
-**Microsoft Store and Meta Horizon Store availability verified November 15, 2026.** Other channel notes below are from October 30.
+**November 15, 2026:** updated Google Play, Microsoft Store, Meta Horizon Store, and pending channel availability. Other channel notes below are from October 30.
 
 - **Apple:** the public App Store listing shows **1.0.3**, following the iPhone Duo adaptation in 1.0.2. Apple TV is available as a hardware-reference edition.
-- **Android and Wear OS:** **1.1.5** reached production on October 20. ZIP media import, fold-aware controls, and direct screen pointing are covered in the guides.
+- **Android:** [Google Play](https://play.google.com/store/apps/details?id=org.opensourcepc110.atlas) lists the optional 3D laptop for Android XR. Mobile and XR are on the active **1.1.6** production track. The last verified Wear OS release was **1.1.5**.
 - **Windows:** [Get PC110 Atlas from the Microsoft Store](https://apps.microsoft.com/detail/9P4QHSVPL2VF) for free on x64 PCs running Windows 10 build 19041 or later.
 - **Standalone Mac and Windows downloads:** **1.0.3** is published. Homebrew supports Intel and Apple silicon; Chocolatey lists 1.0.3 with **Exempted** status.
 - **Raspberry Pi:** the ARM64 review build is available, but the Pi-Apps pull request remains open.

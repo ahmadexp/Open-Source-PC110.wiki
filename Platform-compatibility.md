@@ -1,6 +1,6 @@
 # PC110 Atlas platform compatibility
 
-**Microsoft Store and Meta Horizon Store checked November 15, 2026; other channels checked October 30.** Availability, feature support, and physical-device validation are separate. Store eligibility also depends on the device, operating system, and region.
+**Checked November 15, 2026:** Google Play production (mobile and Android XR), Microsoft Store, Meta Horizon Store, and the preview and pending channels below. Other channel dates are in the [release record](Release-notes).
 
 [Released editions](#released-editions) · [Previews](#previews-and-pending-channels) · [Feature differences](#edition-differences) · [Installation](#install-or-update)
 
@@ -19,7 +19,8 @@
 | **Windows / Microsoft Store** | Windows 10 build 19041 or later, x64 | [PC110 Atlas](https://apps.microsoft.com/detail/9P4QHSVPL2VF), free. |
 | **Windows standalone** | Windows 10+ x64 | **1.0.3** [MSI and EXE](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/desktop-v1.0.3). Built and tested on Windows 11 x64. Installers are not Authenticode signed. |
 | **Windows / Chocolatey** | Windows 10+ x64 | [**1.0.3**](https://community.chocolatey.org/packages/pc110-atlas/1.0.3) is listed as latest with **Exempted** status. Validation and installation verification passed; scanning has a file-size exemption. |
-| **Android phones, tablets, and foldables** | Android 8.0+; ARM64 or x86-64 operating-system runtime | [Google Play](https://play.google.com/store/apps/details?id=org.opensourcepc110.atlas), **1.1.5**, production rollout published October 20. ZIP import, direct screen pointing, keyboard/mouse input, and fold-aware layouts. |
+| **Android phones, tablets, and foldables** | Android 8.0+ with a 64-bit ARM64 or x86-64 runtime | [Google Play](https://play.google.com/store/apps/details?id=org.opensourcepc110.atlas), **1.1.6 (12)**, active in production. Includes ZIP import, direct screen pointing, keyboard/mouse input, and fold-aware layouts. |
+| **Android XR** | Compatible 64-bit Android XR headset | Included in the [Google Play production app](https://play.google.com/store/apps/details?id=org.opensourcepc110.atlas), **1.1.6**. The optional Full Space laptop is a preview tested in the XR simulator. Physical input, placement, and sustained performance still need headset testing. See [spatial controls](Spatial-PC110#android-xr-preview). |
 | **Wear OS / PC110 Live** | Wear OS 3+; paired compatible Android phone with Google Play services | [Google Play companion](https://play.google.com/store/apps/details?id=org.opensourcepc110.atlas), **1.1.5**, production rollout published October 20. Physical pairing/audio coverage remains limited. |
 | **Chromebooks and Android handhelds** | Compatible 64-bit Android runtime and Google Play availability | Included in the Android edition: resizable workspace and optional gamepad controls. Real-device coverage varies; Intel runtime, ChromeOS, and controller combinations need broader testing. |
 | **Linux / Snap** | amd64 or arm64 Linux desktop with snapd | [Snap Store](https://snapcraft.io/pc110-atlas), **1.0.0 stable**. Portable edition. |
@@ -33,12 +34,12 @@ The unified Apple listing establishes the listed platform requirements and curre
 
 | Target | Current position | Evidence / access |
 | --- | --- | --- |
-| **Android XR** | Optional Full Space laptop in the Android edition. Simulator-tested preview; physical headset input and performance remain to be validated. Separate from Meta Quest. | [Android source release](https://github.com/ahmadexp/PC110_MiSTer/releases/tag/pc110-android-1.1.5), [spatial guide](Spatial-PC110) |
-| **Amazon Fire tablets** | Separate build without Google Play services prepared. Physical-device validation and Amazon Appstore publication are not confirmed. Requires API 26+ and a 64-bit ARM64 runtime. | [Android source release](https://github.com/ahmadexp/PC110_MiSTer/releases/tag/pc110-android-1.1.5) |
-| **Raspberry Pi / Pi-Apps** | ARM64 **1.0.1 review build** available; tested on Raspberry Pi 5. Pi-Apps inclusion is **still pending**. | [Review release](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/desktop-v1.0.1), [open PR #3051](https://github.com/Botspot/pi-apps/pull/3051), [testing guide](https://github.com/ahmadexp/homebrew-pc110-atlas/blob/main/desktop/packaging/pi-apps/README.md) |
+| **Amazon Fire tablets** | ARM64 build for API 26+, ready for Fire hardware testing. Simulator checks passed. File selection and boot on a physical Fire tablet still need verification. | [Android source release](https://github.com/ahmadexp/PC110_MiSTer/releases/tag/pc110-android-1.1.6). No public Amazon Appstore listing verified. |
+| **Raspberry Pi / Pi-Apps** | The 1.0.1 ARM64 review package is available to install manually and was tested on Raspberry Pi 5. The catalog request is open. Both upstream PR checks stopped at checkout, before app validation. | [Download the ARM64 package](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/desktop-v1.0.1) · [Six passing fork tests](https://github.com/ahmadexp/pi-apps/actions/runs/35410295929) · [Pi-Apps PR #3051](https://github.com/Botspot/pi-apps/pull/3051) |
 | **IRIX / Unix X11** | Experimental IRIX 6.5 MIPS n32 source kit. Linux X11 frontend checks do not establish operation on an SGI workstation. | [Source release](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/irix-v1.0.0), [build guide](https://github.com/ahmadexp/homebrew-pc110-atlas/blob/main/unix/README.md) |
-| **Browser and Tizen** | Experimental portable-core work. No claim of parity with native guest execution, audio, or spatial editions. | Follow [project discussions](https://github.com/ahmadexp/Open-Source-PC110/discussions) for distribution updates. |
-| **PlayStation** | No released edition or public installation is confirmed. | No download is advertised. |
+| **Web browser** | WebAssembly build works locally. Guest boot, framebuffer output, keyboard input, disk export, and restart passed on November 15. | Public hosting URL unverified. |
+| **Samsung Tizen / Family Hub** | Browser prototype tested in desktop Chromium. A signed native package and physical device test are still outstanding. | Samsung received the Family Hub partnership request on October 13. Partner approval and a public listing remain unconfirmed. |
+| **PlayStation** | Concept plan drafted. Developer registration is incomplete in the latest project record. | No console build or public download verified. |
 
 **Not currently supported:** Android TV / Google TV store installation, Android Auto or Automotive, 32-bit Android runtimes, and Amazon Vega OS. A 64-bit CPU alone does not establish a 64-bit Android operating system.
 

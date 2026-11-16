@@ -1,20 +1,20 @@
 # Release record and current work
 
-**Microsoft Store and Meta Horizon Store verified November 15, 2026.** The previous channel review was October 30. This page separates public availability from development and review activity. Older source READMEs can retain historical submission states; the evidence below explains the current wiki table.
+**November 15, 2026:** Google Play production (mobile and Android XR), Microsoft Store, Meta Horizon Store, and pending distribution checks updated. Other entries include their last verification date.
 
 ## Current release snapshot
 
 | Channel | Version / state | Evidence and verification date |
 | --- | --- | --- |
 | Apple App Store | Public listing **1.0.3**; lists iPhone, iPad, Mac, Vision, TV, and Watch | [Public listing](https://apps.apple.com/us/app/pc-110/id6801404183), checked October 30. Per-platform build numbers are not inferred from the unified page. |
-| Google Play, phone/tablet | **1.1.5 (11)**, production rollout published October 20 | Maintainer Play Console confirmation October 30; [public app](https://play.google.com/store/apps/details?id=org.opensourcepc110.atlas), [corresponding source](https://github.com/ahmadexp/PC110_MiSTer/releases/tag/pc110-android-1.1.5) |
-| Google Play, Wear OS | **1.1.5 (1000011)**, production rollout published October 20 | Same maintainer confirmation and [source release](https://github.com/ahmadexp/PC110_MiSTer/releases/tag/pc110-android-1.1.5) |
+| Google Play, phone/tablet and Android XR | **1.1.6 (12)**, active production track in 178 countries/regions. The XR 3D laptop is included as a preview. | Play Console checked November 15. [Public listing](https://play.google.com/store/apps/details?id=org.opensourcepc110.atlas) · [Corresponding source](https://github.com/ahmadexp/PC110_MiSTer/releases/tag/pc110-android-1.1.6) |
+| Google Play, Wear OS | **1.1.5 (1000011)**, production rollout published October 20 | Play Console confirmation October 30 and [source release](https://github.com/ahmadexp/PC110_MiSTer/releases/tag/pc110-android-1.1.5) |
 | Mac standalone / Homebrew | **1.0.3**, published October 17 | [Release](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/desktop-v1.0.3), checked October 30 |
 | Microsoft Store | Public and free for Windows x64 | [Store listing](https://apps.microsoft.com/detail/9P4QHSVPL2VF), verified November 15, 2026 in the U.S. catalog. Requires Windows 10 build 19041 or later. |
 | Windows standalone | **1.0.3**, published October 17 | [Release](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/desktop-v1.0.3), checked October 30 |
 | Chocolatey | **1.0.3**, latest, **Exempted** | [Version history and checks](https://community.chocolatey.org/packages/pc110-atlas/1.0.3#versionhistory), checked October 30 |
 | Snap | **1.0.0 stable** | [Store listing](https://snapcraft.io/pc110-atlas), checked October 30 |
-| Pi-Apps | **1.0.1 candidate**; upstream inclusion pending | [PR #3051](https://github.com/Botspot/pi-apps/pull/3051) remains open and unmerged, checked October 30 |
+| Pi-Apps | ARM64 review package downloadable. Upstream catalog inclusion pending. | [Download](https://github.com/ahmadexp/homebrew-pc110-atlas/releases/tag/desktop-v1.0.1) · [PR #3051](https://github.com/Botspot/pi-apps/pull/3051), open with two failing checks, verified November 15. |
 | Meta Quest | **Free Early Access release** of the hardware exhibit | [Public store listing](https://www.meta.com/experiences/pc110-atlas/1424274187425765/), checked November 15, 2026. Meta lists it under Learning for Quest 2, Pro, 3, and 3S. |
 
 A timestamp above describes the evidence, not a guarantee that a channel cannot change afterward.
@@ -68,7 +68,7 @@ The Quest education edition, 1.2.0 (build 11), replaces the earlier guest displa
 | Area | Remaining evidence or milestone |
 | --- | --- |
 | Windows 95 | Resolve and reproduce remaining stability/text issues across supported guest configurations |
-| Pi-Apps | Upstream maintainer acceptance |
+| Pi-Apps | Maintainer review and successful upstream PR checks |
 | Quest | Broader physical headset checks for controller input, room view, and sustained performance |
 | Android XR | Physical headset input, placement, and sustained performance validation |
 | Wear OS | Broader paired-device transport, speaker, and recovery checks |
